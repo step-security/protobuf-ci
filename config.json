@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "protocolbuffers/protobuf-ci",
+    "synced_tag": "v7.0.0",
+    "synced_commit": "a443319983465fc76209be6e9ac8429ff72e9545",
+    "archived": false
+  }
+}
